@@ -20,7 +20,7 @@ grupo | Grupo o departamento | Texto | 2º Bachillerato A
 
 <h2>Proceso de Importación</h2>
 <ol>
-<li>Crear el archivo CSV siguiendo el formato especificado</li>
+<li>Crear el archivo CSV siguiendo el formato</li>
 <li>Asegurarse de que todos los campos están completos</li>
 <li>Guardar el archivo con extensión <code>.csv</code></li>
 <li>Importar dentro de la biblioteca</li>
