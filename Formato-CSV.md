@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Documentación del Formato CSV</h1>
+<html><head></head><body><h1>Documentación del Formato CSV</h1>
 <p>Este documento define la estructura del archivo CSV utilizado en nuestro sistema para gestionar datos de usuarios.</p>
 <h2>Estructura General</h2>
 <p>El archivo debe ser un CSV (valores separados por comas) con los siguientes campos en el orden especificado:</p>
@@ -18,10 +18,6 @@ telefono | Número de teléfono | Numérico | 612345678
 centro | Centro educativo o laboral | Texto | IES Fernando III
 grupo | Grupo o departamento | Texto | 2º Bachillerato A
 
-
-<h2>Ejemplo de Registro</h2>
-<pre><code>María,García,López,maria.garcia@ejemplo.com,612345678,IES Fernando III,2º Bachillerato A
-</code></pre>
 <h2>Consideraciones Importantes</h2>
 <ul>
 <li>No incluir cabeceras adicionales en el archivo</li>
@@ -30,11 +26,7 @@ grupo | Grupo o departamento | Texto | 2º Bachillerato A
 <li>Codificación recomendada: UTF-8</li>
 <li>No incluir caracteres especiales en los nombres de archivo</li>
 </ul>
-<h2>Ejemplo de Archivo Completo</h2>
-<pre><code>Juan,Pérez,Gómez,juan.perez@ejemplo.com,611222333,IES Fernando III,1º ESO B
-María,García,López,maria.garcia@ejemplo.com,612345678,IES Fernando III,2º Bachillerato A
-Carlos,Martínez,Ruiz,carlos.martinez@ejemplo.com,633444555,CEIP Cervantes,5º Primaria C
-</code></pre>
+
 <h2>Proceso de Importación</h2>
 <ol>
 <li>Crear el archivo CSV siguiendo el formato especificado</li>
