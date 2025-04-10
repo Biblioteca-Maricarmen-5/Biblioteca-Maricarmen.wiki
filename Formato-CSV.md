@@ -15,17 +15,8 @@ apellido1 | Primer apellido | Texto | García
 apellido2 | Segundo apellido | Texto | López
 email | Correo electrónico | Dirección de email válida | maria.garcia@ejemplo.com
 telefono | Número de teléfono | Numérico | 612345678
-centro | Centro educativo o laboral | Texto | IES Fernando III
+centro | Centro educativo o laboral | Texto | IES Esteve Terradas
 grupo | Grupo o departamento | Texto | 2º Bachillerato A
-
-<h2>Consideraciones Importantes</h2>
-<ul>
-<li>No incluir cabeceras adicionales en el archivo</li>
-<li>No usar comillas para encerrar los campos, a menos que el texto contenga comas</li>
-<li>Todos los campos son obligatorios</li>
-<li>Codificación recomendada: UTF-8</li>
-<li>No incluir caracteres especiales en los nombres de archivo</li>
-</ul>
 
 <h2>Proceso de Importación</h2>
 <ol>
