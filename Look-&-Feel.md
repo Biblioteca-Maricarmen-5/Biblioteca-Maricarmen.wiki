@@ -29,7 +29,6 @@ Esta guía define el sistema de diseño visual de nuestra aplicación para mante
 
 ### Barra de Navegación
 - Posición fija en la parte superior
-- Altura: 70px
 - Fondo: Azul Principal
 - Texto en blanco
 
