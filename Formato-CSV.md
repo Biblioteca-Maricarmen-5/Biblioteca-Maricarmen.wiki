@@ -23,7 +23,7 @@ grupo | Grupo o departamento | Texto | 2º Bachillerato A
 <li>Crear el archivo CSV siguiendo el formato especificado</li>
 <li>Asegurarse de que todos los campos están completos</li>
 <li>Guardar el archivo con extensión <code>.csv</code></li>
-<li>Importar a través del sistema según el procedimiento establecido</li>
-</ol></body></html><!--EndFragment-->
+<li>Importar dentro de la biblioteca</li>
+</ol></body></html>
 </body>
 </html>
